@@ -299,7 +299,7 @@ export default function LandingPage() {
       {/* BLOCO 4: PROVA SOCIAL (MODELAGEM) */}
       <section className="py-20 bg-green-900 text-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-16">
+          <h2 className="text-3xl font-bold text-center mb-16 text-secondary">
             Veja o que diz quem já fez a Limpeza
           </h2>
 
