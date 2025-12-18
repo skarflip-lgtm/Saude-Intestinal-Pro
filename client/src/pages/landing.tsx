@@ -377,10 +377,10 @@ export default function LandingPage() {
                 <p className="text-green-700 font-medium">Pagamento único. Acesso vitalício.</p>
               </div>
 
-              <div className="space-y-4">
+              <div className="flex flex-col items-center space-y-4">
                 <Button 
                   size="lg" 
-                  className="w-full md:w-auto bg-green-600 hover:bg-green-700 text-white text-xl px-12 py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse"
+                  className="bg-green-600 hover:bg-green-700 text-white text-xl px-12 py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse"
                 >
                   👉 QUERO DESTRAVAR MEU INTESTINO AGORA
                   <span className="block text-sm font-normal opacity-90 mt-1">(Acesso Imediato ao Material)</span>
