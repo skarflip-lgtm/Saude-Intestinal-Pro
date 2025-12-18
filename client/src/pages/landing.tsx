@@ -80,14 +80,14 @@ export default function LandingPage() {
               Descubra o <strong>Protocolo</strong> que destrava seu intestino com cardápios de batidas vitaminadas deliciosas e em 3 dias veja seu corpo funcionar perfeitamente.
             </motion.p>
 
-            <motion.div variants={fadeIn}>
+            <motion.div variants={fadeIn} className="flex justify-center">
               <Button 
                 onClick={scrollToOffer}
                 size="lg" 
-                className="bg-green-600 hover:bg-green-700 text-white text-lg px-8 py-6 h-auto rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse"
+                className="bg-green-600 hover:bg-green-700 text-white text-sm md:text-lg px-6 md:px-8 py-4 md:py-6 h-auto rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse"
               >
                 QUERO DESTRAVAR MEU INTESTINO AGORA
-                <ArrowRight className="ml-2 h-5 w-5" />
+                <ArrowRight className="ml-2 h-4 md:h-5 w-4 md:w-5" />
               </Button>
             </motion.div>
           </motion.div>
@@ -377,13 +377,13 @@ export default function LandingPage() {
                 <p className="text-green-700 font-medium">Pagamento único. Acesso vitalício.</p>
               </div>
 
-              <div className="flex flex-col items-center space-y-4">
+              <div className="flex flex-col items-center space-y-4 w-full">
                 <Button 
                   size="lg" 
-                  className="bg-green-600 hover:bg-green-700 text-white text-xl px-12 py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse"
+                  className="bg-green-600 hover:bg-green-700 text-white text-base md:text-xl px-6 md:px-12 py-4 md:py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse w-full md:w-auto"
                 >
                   👉 QUERO DESTRAVAR MEU INTESTINO AGORA
-                  <span className="block text-sm font-normal opacity-90 mt-1">(Acesso Imediato ao Material)</span>
+                  <span className="block text-xs md:text-sm font-normal opacity-90 mt-1">(Acesso Imediato ao Material)</span>
                 </Button>
                 
                 <div className="flex items-center justify-center gap-4 text-sm text-gray-500 mt-4">
