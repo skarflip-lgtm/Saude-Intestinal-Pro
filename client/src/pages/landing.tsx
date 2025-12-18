@@ -178,7 +178,7 @@ export default function LandingPage() {
             </div>
 
             <div className="text-center bg-green-900 text-white p-8 rounded-2xl shadow-xl">
-              <h3 className="text-2xl font-bold mb-4">A verdade é dura:</h3>
+              <h3 className="text-2xl font-bold mb-4 text-secondary">A verdade é dura:</h3>
               <p className="text-xl">
                 Seu intestino não é preguiçoso. Ele está <span className="text-secondary font-black">"sujo"</span> e <span className="text-secondary font-black">"viciado"</span>.
               </p>
