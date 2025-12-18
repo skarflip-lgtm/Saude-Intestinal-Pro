@@ -77,7 +77,7 @@ export default function LandingPage() {
               variants={fadeIn}
               className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto"
             >
-              Descubra o <strong>Protocolo</strong> que destrava seu intestino com cardápios de batidas vitaminadas deliciosas e em 3 dias veja seu corpo funcionar como um reloginho.
+              Descubra o <strong>Protocolo</strong> que destrava seu intestino com cardápios de batidas vitaminadas deliciosas e em 3 dias veja seu corpo funcionar perfeitamente.
             </motion.p>
 
             <motion.div variants={fadeIn}>
