@@ -24,6 +24,7 @@ import heroImage from "@assets/generated_images/fresh_green_smoothie_with_ingred
 import clockImage from "@assets/generated_images/abstract_clock_made_of_fruits_and_leaves.png";
 import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_health_guide.png";
 import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
+import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
 
 // Animation variants
 const fadeIn = {
@@ -332,9 +333,9 @@ export default function LandingPage() {
                   "Achava que era balela, mas as receitas são muito simples. Não precisei comprar remédios caros. Meu intestino agora é um reloginho, todo dia depois do café da manhã."
                 </p>
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-green-200 rounded-full flex items-center justify-center text-green-900 font-bold">F</div>
+                  <img src={fernandaProfile} alt="Fernanda Souza" className="w-10 h-10 rounded-full object-cover" />
                   <div>
-                    <p className="font-bold">Fernanda S.</p>
+                    <p className="font-bold">Fernanda Souza</p>
                     <p className="text-sm opacity-70">35 anos</p>
                   </div>
                 </div>
