@@ -382,9 +382,7 @@ export default function LandingPage() {
                   size="lg" 
                   className="bg-green-600 hover:bg-green-700 text-white text-sm md:text-xl px-4 md:px-12 py-3 md:py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse w-full md:w-auto flex flex-col items-center justify-center text-center"
                 >
-                  <span className="md:hidden">👉 Destravar Intestino</span>
-                  <span className="hidden md:inline">👉 QUERO DESTRAVAR MEU INTESTINO AGORA</span>
-                  <span className="text-xs md:text-sm font-normal opacity-90 md:mt-2 mt-1 block">(Acesso Já)</span>
+                  COMPRAR
                 </Button>
                 
                 <div className="flex items-center justify-center gap-4 text-sm text-gray-500 mt-4">
