@@ -433,7 +433,8 @@ export default function LandingPage() {
 
               <div className="flex flex-col items-center space-y-4 w-full">
                 <Button 
-                  size="lg" 
+                  size="lg"
+                  onClick={() => window.location.href = 'https://pay.cakto.com.br/3cq3vwx_694553'}
                   className="bg-green-600 hover:bg-green-700 text-white text-sm md:text-xl px-4 md:px-12 py-3 md:py-8 h-auto rounded-xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 font-bold animate-pulse w-full md:w-auto flex flex-col items-center justify-center text-center"
                 >
                   COMPRAR
