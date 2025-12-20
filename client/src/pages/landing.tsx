@@ -26,6 +26,7 @@ import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_heal
 import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
 import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
 import ricardoProfile from "@assets/Image_202512192149_1766192624280.jpeg";
+import ricardoSignature from "@assets/generated_images/dr._ricardo_mendes_handwritten_signature.png";
 
 // Animation variants
 const fadeIn = {
@@ -385,10 +386,11 @@ export default function LandingPage() {
                   Ele desenvolveu o protocolo de Limpeza Intestinal Caseira após analisar estudos que mostram que a maioria das complicações intestinais poderiam ser evitadas com a nutrição correta. Hoje, sua missão é ensinar você a recuperar seu "segundo cérebro" de forma 100% natural, sem precisar de farmácia.
                 </p>
 
-                <div className="flex items-center justify-center md:justify-start gap-2 text-green-700 font-semibold">
-                  <ShieldCheck className="w-5 h-5" />
-                  <span>Formação: Medicina + Especialização em Gastroenterologia</span>
-                </div>
+                <img 
+                  src={ricardoSignature} 
+                  alt="Assinatura Dr. Ricardo Mendes" 
+                  className="h-16 mt-6"
+                />
               </div>
             </div>
           </div>
