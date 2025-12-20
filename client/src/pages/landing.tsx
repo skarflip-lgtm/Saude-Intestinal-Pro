@@ -25,6 +25,7 @@ import clockImage from "@assets/generated_images/abstract_clock_made_of_fruits_a
 import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_health_guide.png";
 import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
 import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
+import ricardoProfile from "@assets/Image_202512192149_1766192624280.jpeg";
 
 // Animation variants
 const fadeIn = {
@@ -341,6 +342,54 @@ export default function LandingPage() {
                 </div>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* BLOCO 4.5: APRESENTAÇÃO DO AUTOR */}
+      <section className="py-20 bg-white border-t border-gray-100">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              {/* Foto do Autor */}
+              <div className="flex justify-center md:justify-start">
+                <div className="relative">
+                  <div className="absolute -inset-4 bg-gradient-to-br from-green-500/20 to-green-600/20 rounded-2xl blur-xl" />
+                  <img 
+                    src={ricardoProfile} 
+                    alt="Dr. Ricardo Mendes" 
+                    className="relative w-64 h-80 rounded-2xl shadow-xl object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* Informações do Autor */}
+              <div className="flex flex-col justify-center">
+                <h3 className="text-4xl font-bold text-gray-900 mb-2">Dr. Ricardo Mendes</h3>
+                <p className="text-lg text-green-600 font-semibold mb-6">Médico especialista em saúde digestiva</p>
+                
+                <p className="text-gray-700 leading-relaxed text-base mb-4">
+                  Com mais de 18 anos de dedicação ao estudo da saúde digestiva, Ricardo Mendes viu de perto o sofrimento que a negligência com o intestino pode causar.
+                </p>
+
+                <p className="text-gray-700 leading-relaxed text-base mb-4">
+                  Embora tenha atuado anos na área da saúde ajudando centenas de pessoas, ele percebeu uma falha grave na abordagem tradicional: o foco excessivo em remédios que apenas mascaram os sintomas.
+                </p>
+
+                <p className="text-gray-700 leading-relaxed text-base mb-4">
+                  Cansado de ver pessoas dependentes de laxantes químicos que destroem a flora intestinal, Ricardo dedicou a última década a pesquisar o que os livros tradicionais ignoram: como restaurar o intestino através da bioquímica dos alimentos.
+                </p>
+
+                <p className="text-gray-700 leading-relaxed text-base mb-6">
+                  Ele desenvolveu o protocolo de Limpeza Intestinal Caseira após analisar estudos que mostram que a maioria das complicações intestinais poderiam ser evitadas com a nutrição correta. Hoje, sua missão é ensinar você a recuperar seu "segundo cérebro" de forma 100% natural, sem precisar de farmácia.
+                </p>
+
+                <div className="flex items-center gap-2 text-green-700 font-semibold">
+                  <ShieldCheck className="w-5 h-5" />
+                  <span>Formação: Medicina + Especialização em Gastroenterologia</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
