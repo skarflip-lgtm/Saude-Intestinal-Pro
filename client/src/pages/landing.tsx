@@ -365,7 +365,7 @@ export default function LandingPage() {
               </div>
 
               {/* Informações do Autor */}
-              <div className="flex flex-col justify-center">
+              <div className="flex flex-col justify-center text-center md:text-left">
                 <h3 className="text-4xl font-bold text-gray-900 mb-2">Ricardo Mendes</h3>
                 <p className="text-lg text-green-600 font-semibold mb-6">Especialista em saúde digestiva</p>
                 
@@ -385,7 +385,7 @@ export default function LandingPage() {
                   Ele desenvolveu o protocolo de Limpeza Intestinal Caseira após analisar estudos que mostram que a maioria das complicações intestinais poderiam ser evitadas com a nutrição correta. Hoje, sua missão é ensinar você a recuperar seu "segundo cérebro" de forma 100% natural, sem precisar de farmácia.
                 </p>
 
-                <div className="flex items-center gap-2 text-green-700 font-semibold">
+                <div className="flex items-center justify-center md:justify-start gap-2 text-green-700 font-semibold">
                   <ShieldCheck className="w-5 h-5" />
                   <span>Formação: Medicina + Especialização em Gastroenterologia</span>
                 </div>
