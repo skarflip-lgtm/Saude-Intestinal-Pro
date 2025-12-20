@@ -389,7 +389,7 @@ export default function LandingPage() {
                 <img 
                   src={ricardoSignature} 
                   alt="Assinatura Dr. Ricardo Mendes" 
-                  className="h-24 mt-6 object-contain"
+                  className="h-40 mt-2 object-contain"
                 />
               </div>
             </div>
