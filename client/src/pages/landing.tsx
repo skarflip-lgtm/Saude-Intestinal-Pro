@@ -26,7 +26,7 @@ import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_heal
 import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
 import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
 import ricardoProfile from "@assets/Image_202512192149_1766192624280.jpeg";
-import ricardoSignature from "@assets/generated_images/clear_professional_dr._ricardo_mendes_signature.png";
+import ricardoSignature from "@assets/generated_images/ricardo_mendes_handwritten_signature.png";
 
 // Animation variants
 const fadeIn = {
@@ -142,7 +142,7 @@ export default function LandingPage() {
       </header>
 
       {/* BLOCO 1: IDENTIFICAÇÃO E EMPATIA (A DOR) */}
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">
@@ -192,7 +192,7 @@ export default function LandingPage() {
       </section>
 
       {/* BLOCO 2: O MECANISMO ÚNICO (A REVELAÇÃO) */}
-      <section className="py-20 bg-green-50 relative overflow-hidden">
+      <section className="py-12 bg-green-50 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-64 h-64 bg-green-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob" />
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/30 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000" />
 
@@ -230,7 +230,7 @@ export default function LandingPage() {
       </section>
 
       {/* BLOCO 3: O QUE VOCÊ VAI RECEBER (ENTREGÁVEIS) */}
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-secondary font-bold tracking-wider uppercase text-sm">Apresentamos o Método</span>
@@ -301,7 +301,7 @@ export default function LandingPage() {
       </section>
 
       {/* BLOCO 4: PROVA SOCIAL (MODELAGEM) */}
-      <section className="py-20 bg-green-900 text-white">
+      <section className="py-12 bg-green-900 text-white">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-16 text-secondary">
             Veja o que diz quem já fez a Limpeza
@@ -348,7 +348,7 @@ export default function LandingPage() {
       </section>
 
       {/* BLOCO 4.5: APRESENTAÇÃO DO AUTOR */}
-      <section className="py-20 bg-white border-t border-gray-100">
+      <section className="py-12 bg-white border-t border-gray-100">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl font-bold text-center text-gray-900 mb-16">SOBRE O AUTOR</h2>
           <div className="max-w-5xl mx-auto">
@@ -398,7 +398,7 @@ export default function LandingPage() {
       </section>
 
       {/* BLOCO 5: ANCORAGEM DE PREÇO E OFERTA */}
-      <section id="offer" className="py-20 bg-gradient-to-b from-white to-green-50">
+      <section id="offer" className="py-12 bg-gradient-to-b from-white to-green-50">
         <div className="container mx-auto px-4 text-center">
           <div className="max-w-3xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
             <div className="bg-red-50 p-4 border-b border-red-100">
