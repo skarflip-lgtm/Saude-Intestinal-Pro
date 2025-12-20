@@ -26,7 +26,7 @@ import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_heal
 import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
 import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
 import ricardoProfile from "@assets/Image_202512192149_1766192624280.jpeg";
-import ricardoSignature from "@assets/generated_images/dr._ricardo_mendes_handwritten_signature.png";
+import ricardoSignature from "@assets/generated_images/clear_professional_dr._ricardo_mendes_signature.png";
 
 // Animation variants
 const fadeIn = {
@@ -389,7 +389,7 @@ export default function LandingPage() {
                 <img 
                   src={ricardoSignature} 
                   alt="Assinatura Dr. Ricardo Mendes" 
-                  className="h-16 mt-6"
+                  className="h-24 mt-6 object-contain"
                 />
               </div>
             </div>
