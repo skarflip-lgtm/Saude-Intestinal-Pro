@@ -20,13 +20,13 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-import heroImage from "@assets/generated_images/fresh_green_smoothie_with_ingredients.png";
-import clockImage from "@assets/generated_images/abstract_clock_made_of_fruits_and_leaves.png";
-import bookCover from "@assets/generated_images/digital_ebook_cover_for_gut_health_guide.png";
-import mariaProfile from "@assets/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.jpg";
-import fernandaProfile from "@assets/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.jpg";
-import ricardoProfile from "@assets/Image_202512192149_1766192624280.jpeg";
-import ricardoSignature from "@assets/generated_images/ricardo_mendes_handwritten_signature.png";
+import heroImage from "@assets/webp_images/fresh_green_smoothie_with_ingredients.webp";
+import clockImage from "@assets/webp_images/abstract_clock_made_of_fruits_and_leaves.webp";
+import bookCover from "@assets/webp_images/digital_ebook_cover_for_gut_health_guide.webp";
+import mariaProfile from "@assets/webp_images/4b6aa70b-c0f8-44f3-84f1-49cec73a1fef_1766188578227.webp";
+import fernandaProfile from "@assets/webp_images/c57e083e-3641-4d5e-872f-12e7a7a7fc6d_1766188713316.webp";
+import ricardoProfile from "@assets/webp_images/Image_202512192149_1766192624280.webp";
+import ricardoSignature from "@assets/webp_images/ricardo_mendes_handwritten_signature.webp";
 
 // Animation variants
 const fadeIn = {
