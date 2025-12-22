@@ -108,6 +108,9 @@ export default function LandingPage() {
                 src={heroImage} 
                 alt="Suco verde detox" 
                 className="w-full h-auto object-cover"
+                loading="eager"
+                width="600"
+                height="400"
               />
               <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg text-sm font-semibold text-green-800 shadow-lg">
                 ✅ 100% Natural
@@ -223,6 +226,7 @@ export default function LandingPage() {
                 src={clockImage} 
                 alt="Intestino reloginho" 
                 className="relative w-full max-w-md mx-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
           </div>
@@ -293,6 +297,7 @@ export default function LandingPage() {
                     src={bookCover} 
                     alt="Capa do Guia" 
                     className="relative w-64 md:w-80 shadow-2xl rounded-lg transform group-hover:scale-105 transition-transform duration-500 rotate-y-12 group-hover:rotate-y-0"
+                    loading="lazy"
                   />
                </div>
             </div>
@@ -317,7 +322,7 @@ export default function LandingPage() {
                   "Eu ficava até 10 dias sem ir ao banheiro. Minha barriga era dura como pedra. Segui o Guia e no segundo dia foi um alívio que eu não sentia há anos. Perdi 2kg só de inchaço na primeira semana!"
                 </p>
                 <div className="flex items-center gap-3">
-                  <img src={mariaProfile} alt="Maria Candida" className="w-10 h-10 rounded-full object-cover" />
+                  <img src={mariaProfile} alt="Maria Candida" className="w-10 h-10 rounded-full object-cover" loading="lazy" />
                   <div>
                     <p className="font-bold">Maria Candida</p>
                     <p className="text-sm opacity-70">42 anos</p>
@@ -335,7 +340,7 @@ export default function LandingPage() {
                   "Achava que era balela, mas as receitas são muito simples. Não precisei comprar remédios caros. Meu intestino agora é um reloginho, todo dia depois do café da manhã."
                 </p>
                 <div className="flex items-center gap-3">
-                  <img src={fernandaProfile} alt="Fernanda Souza" className="w-10 h-10 rounded-full object-cover" />
+                  <img src={fernandaProfile} alt="Fernanda Souza" className="w-10 h-10 rounded-full object-cover" loading="lazy" />
                   <div>
                     <p className="font-bold">Fernanda Souza</p>
                     <p className="text-sm opacity-70">35 anos</p>
@@ -361,6 +366,7 @@ export default function LandingPage() {
                     src={ricardoProfile} 
                     alt="Ricardo Mendes" 
                     className="relative w-64 h-80 rounded-2xl shadow-xl object-cover"
+                    loading="lazy"
                   />
                 </div>
               </div>
@@ -390,6 +396,7 @@ export default function LandingPage() {
                   src={ricardoSignature} 
                   alt="Assinatura Dr. Ricardo Mendes" 
                   className="h-40 mt-2 object-contain"
+                  loading="lazy"
                 />
               </div>
             </div>
