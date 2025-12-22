@@ -52,7 +52,7 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col font-sans overflow-x-hidden">
+    <div className="min-h-screen flex flex-col font-sans overflow-x-hidden selection:bg-green-100 selection:text-green-900">
       {/* Announcement Bar */}
       <div className="bg-primary text-primary-foreground py-2 text-center text-sm font-semibold tracking-wide">
         🛑 PARE DE SOFRER COM INCHAÇO E CONSTIPAÇÃO HOJE
