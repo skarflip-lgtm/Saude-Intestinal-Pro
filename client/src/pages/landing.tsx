@@ -103,7 +103,7 @@ export default function LandingPage() {
             transition={{ duration: 0.8 }}
             className="mt-12 md:mt-16 max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center"
           >
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 bg-gray-100 min-h-[400px]">
               <img 
                 src={heroImage} 
                 alt="Suco verde detox" 
@@ -111,6 +111,7 @@ export default function LandingPage() {
                 loading="eager"
                 width="600"
                 height="400"
+                decoding="async"
               />
               <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg text-sm font-semibold text-green-800 shadow-lg">
                 ✅ 100% Natural
