@@ -17,8 +17,14 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="/assets/fresh_green_smoothie_with_ingredients-B_OdnGxx.webp">
+    <link rel="preload" as="image" href="/assets/fresh_green_smoothie_with_ingredients-B_OdnGxx.webp" fetchpriority="high">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Inter:wght@400;900&display=swap">
+    <style>
+      /* Critical CSS Inline */
+      :root { --primary: #16a34a; --background: #ffffff; }
+      body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; }
+      .hero-bg { background: linear-gradient(to bottom, #f0fdf4, #ffffff); }
+    </style>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Inter:wght@400;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Inter:wght@400;900&display=swap" rel="stylesheet"></noscript>
   </head>
